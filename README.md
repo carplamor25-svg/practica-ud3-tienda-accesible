@@ -28,13 +28,19 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 13 |       |                 |                            |                                     |
 | 14 |       |                 |                            |                                     |
 | 15 |       |                 |                            |                                     |
-
+-----------------------------------------------------------------------------------------------------
 Mejora 1: 
-Declarar el idioma del documento y un título descriptivo, es decir revisando el codigo he podido encontrar que en ningun momento se declara el idioma del archivo:
-La etiqueta <html> no tenia el atributo lang='es' y el <title> mostraba el texto generico 'Document'.
+
+Fichero: index.html (etiquetas <html> y <title>) | Criterio WCAG: 3.1.1 Idioma de la página (A) y 2.4.2 Titulado de páginas (A)
+
+Declarar el idioma del documento y un título descriptivo, es decir revisando el codigo he podido encontrar que en ningun momento se declara el idioma del archivo : La etiqueta <html> no tenia el atributo lang='es' y el <title> mostraba el texto generico 'Document'.
+
 El cambio: se añadió lang='es' en <html> y se cambió el título a 'Olivar de la Sierra · Aceite de oliva virgen extra de Córdoba' en vez del predeterminado que aparecia con Document
-El porque del problema, ya que al no predefinir el lenguaje de la páigina web la imposibilidad de poder traducirla e identificar el idioma de esta misma. 
+
+El porque del problema: ya que al no predefinir el lenguaje de la páigina web la imposibilidad de poder traducirla e identificar el idioma de esta misma. 
+
 A quién ayuda: Usuarios ciegos con lector de pantalla (NVDA/Orca) para que el sintetizador pronuncie en español, y cualquier usuario para identificar la pestaña abierta.
+-----------------------------------------------------------------------------------------------------
 ## 2. Retos extra (opcional)
 
 | Reto | Qué he hecho | Criterio WCAG | Por qué |
