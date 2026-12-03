@@ -52,9 +52,10 @@ A quién ayuda: Usuarios ciegos con lector de pantalla (NVDA/Orca) para que el s
 
 Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
-- Resultado **antes** de mis cambios (nº de errores o puntuación):
+- Resultado **antes** de mis cambios (nº de errores o puntuación): la puntuacion obetenia con Lighthouse ha sido de: un 58% de accesibilidad, un 100% de rendimiento y por último tiene una puntuación de 12 sobre 100 de puntos de recursos y funcionamiento. Con algunos erroes de consola y evio de datos.  
 - Resultado **después** de mis cambios:
 - Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
+Problema de colores demasiados claros y apenas lejibles junto con apartados que no funcionan correctamente. 
 
 ## 4. Pruebas manuales antes
 
@@ -66,7 +67,10 @@ No muestra en ningun momento cuando tabulas rapidamente para moverte por la pagi
 - [ ] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
 0 elementos responsivos, es decir la página web se aumenta al 200x200 pero los elementos no se adaptan al tamaño correspondiente y al 400% ya es totalmente desproporcional es decir todo se sale de la pantalla, nada se muestra claramente.
 - [ ] Probar el formulario con errores (vacío y con un correo sin @):
+Podemos observar que se traga todos los errores y envia el formulario aunque hayas introducido campos erroneos y acepta la peticion mostrando una alerta en el navegador de que has enviado correctamente el formulario.
+
 - [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
+El lector pronuncia correctamente en español (lang="es"), anuncia las regiones semánticas (navegación, principal, pie), lee el enlace "Saltar al contenido principal", describe cada botella en lugar de leer el nombre de archivo, distingue cada enlace "Más información", reconoce todos los botones nativos, asocia cada celda de la tabla de envíos con su cabecera y lee las etiquetas y mensajes de error del formulario.
 
 ## 4.1 Pruebas manuales despues
 
