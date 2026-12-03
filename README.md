@@ -37,7 +37,7 @@ Declarar el idioma del documento y un título descriptivo, es decir revisando el
 
 El cambio: se añadió lang='es' en <html> y se cambió el título a 'Olivar de la Sierra · Aceite de oliva virgen extra de Córdoba' en vez del predeterminado que aparecia con Document
 
-El porque del problema: ya que al no predefinir el lenguaje de la páigina web la imposibilidad de poder traducirla e identificar el idioma de esta misma. 
+El porque del problema: ya que al no predefinir el lenguaje de la página web la imposibilidad de poder traducirla e identificar el idioma de esta misma. 
 
 A quién ayuda: Usuarios ciegos con lector de pantalla (NVDA/Orca) para que el sintetizador pronuncie en español, y cualquier usuario para identificar la pestaña abierta.
 -----------------------------------------------------------------------------------------------------
@@ -56,7 +56,7 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 - Resultado **después** de mis cambios:
 - Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
 
-## 4. Pruebas manuales
+## 4. Pruebas manuales antes
 
 (Marca con una X lo que has comprobado y anota qué has visto.)
 
@@ -67,6 +67,8 @@ No muestra en ningun momento cuando tabulas rapidamente para moverte por la pagi
 0 elementos responsivos, es decir la página web se aumenta al 200x200 pero los elementos no se adaptan al tamaño correspondiente y al 400% ya es totalmente desproporcional es decir todo se sale de la pantalla, nada se muestra claramente.
 - [ ] Probar el formulario con errores (vacío y con un correo sin @):
 - [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
+
+## 4.1 Pruebas manuales despues
 
 ## 5. Reflexión
 
