@@ -29,6 +29,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 14 |       |                 |                            |                                     |
 | 15 |       |                 |                            |                                     |
 
+
 ## 2. Retos extra (opcional)
 
 | Reto | Qué he hecho | Criterio WCAG | Por qué |
