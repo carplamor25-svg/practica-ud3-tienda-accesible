@@ -4,8 +4,8 @@ Nombre y apellidos: Carlos Plata Morán
 
 ## Enlaces
 
-- Repositorio: 
-- Página publicada (GitHub Pages):
+- Repositorio: https://github.com/carplamor25-svg/practica-ud3-tienda-accesible.git 
+- Página publicada (GitHub Pages): https://carplamor25-svg.github.io/practica-ud3-tienda-accesible/
 
 ## 1. Las 15 mejoras
 
@@ -49,7 +49,10 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 (Marca con una X lo que has comprobado y anota qué has visto.)
 
 - [ ] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
+No muestra en ningun momento cuando tabulas rapidamente para moverte por la pagina web donde te encuentras, porque el indicador del foco es invisible y ademas el teclado salta directamente sobre los 4 botones de la web porque al estar programados con <div onclick>. los recibe como 1 solo 
+
 - [ ] Ampliar la página al 200 % y a 400 % (ancho equivalente de 320 px):
+0 elementos responsivos, es decir la página web se aumenta al 200x200 pero los elementos no se adaptan al tamaño correspondiente y al 400% ya es totalmente desproporcional es decir todo se sale de la pantalla, nada se muestra claramente.
 - [ ] Probar el formulario con errores (vacío y con un correo sin @):
 - [ ] Escuchar la página con un lector de pantalla (Orca en Linux, NVDA en Windows) durante al menos un minuto:
 
