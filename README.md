@@ -41,6 +41,76 @@ El porque del problema: ya que al no predefinir el lenguaje de la página web la
 
 A quién ayuda: Usuarios ciegos con lector de pantalla (NVDA/Orca) para que el sintetizador pronuncie en español, y cualquier usuario para identificar la pestaña abierta.
 -----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 2: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 3: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 4: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 5: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 6: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 7: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 8: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 9: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 10: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 11: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 12: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 13: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 14: 
+
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Mejora 15: 
+
+-----------------------------------------------------------------------------------------------------
 ## 2. Retos extra (opcional)
 
 | Reto | Qué he hecho | Criterio WCAG | Por qué |
@@ -74,9 +144,18 @@ El lector pronuncia correctamente en español (lang="es"), anuncia las regiones 
 
 ## 4.1 Pruebas manuales despues
 
+
 ## 5. Reflexión
 
 1. ¿Qué mejora crees que beneficia a más tipos de usuarios? Razónalo:
+La mejora del contraste de colores (Mejora 9) junto con el diseño fluido sin bloqueo de zoom (Mejoras 2 y 10). No solo resultan imprescindibles para personas con baja visión, daltonismo o presbicia, sino que también benefician a cualquier usuario sin discapacidad que consulte la tienda desde un teléfono móvil en exteriores con luz solar directa o desde pantallas de bajo brillo, ademas de la adaptabilidad de esta misma y los recursos facilitanto su visualización incluso a personas completamente normales, haciendo la navegación por esta misma mas satisfactoria.
+
 2. ¿Por qué un `<div onclick="...">` no equivale a un `<button>`? Pon al menos tres diferencias:
+
+!1) Accesibilidad por teclado: un <button> recibe el foco automáticamente al pulsar Tab, mientras que un <div> es ignorado por el navegador. 2) Activación estándar: un <button> se dispara tanto con la tecla Enter como con la barra Espacio de forma nativa; un <div onclick> solo responde al clic del ratón. 3) Semántica ARIA/HTML: un lector de pantalla anuncia el rol 'botón' al llegar a un <button>, mientras que lee un <div> como texto plano sin avisar de que es interactivo.
+
 3. ¿Qué no puede detectar una herramienta automática y por qué sigue siendo necesaria la revisión manual?
+Las auditorías automáticas verifican reglas sintácticas (si existe un atributo alt, un label o suficiente contraste), pero no comprenden el significado ni la experiencia real: no detectan si alt='logo.png' es inútil, si el texto de un enlace fuera de contexto es ambiguo, si el orden de tabulación resulta lógico o si una animación marea al leer. Por ello es indispensable combinar el análisis automático con pruebas de teclado, zoom y lector de pantalla.
+
 4. ¿Qué nivel de conformidad WCAG (A, AA o AAA) crees que cumple ahora la página? ¿Qué más comprobarías para afirmarlo?
+Actualmente cumple el nivel AA de WCAG 2.1 (que engloba todos los criterios de nivel A y AA exigidos por la normativa europea), pero no alcanza el nivel AAA (que exige ratios de contraste mínimos de 7:1 en todos los elementos, como los botones dorados). Para certificarlo al 100 % realizaría pruebas con usuarios reales con diversas discapacidades y revisaría manualmente los 50 criterios de conformidad WCAG 2.1 AA en distintos navegadores y lectores de pantalla.
