@@ -76,6 +76,11 @@ A quién ayuda: Usuarios de tecnologías de apoyo que navegan saltando entre reg
 
 -----------------------------------------------------------------------------------------------------
 Mejora 5: 
+Fichero: index.html (títulos de cabecera, secciones y productos)
+Criterio WCAG: 1.3.1 (A) y 2.4.6 Encabezados y etiquetas (AA)
+Problema detectado: No existía <h1> (era un <div>), las secciones usaban <h4> saltándose niveles y los productos usaban <h2> dentro de <h4>.
+Qué se ha cambiado: Se estableció un único <h1> para el título principal, <h2> para cada sección ('Nuestros aceites', 'Gastos de envío', 'Contacto') y <h3> para cada aceite.
+A quién ayuda: Usuarios de lectores de pantalla que exploran la estructura de la página listando sus encabezados de forma jerárquica ya que todo se encontraba organizado con divs y completa usencia de h1 y jerarquia.
 
 -----------------------------------------------------------------------------------------------------
 
