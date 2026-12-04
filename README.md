@@ -179,7 +179,12 @@ A quién ayuda: Usuarios de lectores de pantalla, personas con dificultades cogn
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 15: 
+Mejora 15: Identificación accesible de errores en texto (no solo color rojo) y aviso dinámico del carrito
+Ficheros: js/script.js y index.html 
+Criterio WCAG: 1.4.1 Uso del color (A), 3.3.1 Identificación de errores (A) y 4.1.3 Mensajes de estado (AA)
+Problema detectado: La validación solo ponía el borde rojo sin texto explicativo, no verificaba si el correo contenía '@' y el carrito no anunciaba actualizaciones, ni los fallos ni las interacciones con toda la interfaz de la página web.
+Qué se ha cambiado: Se añadieron mensajes descriptivos vinculados con aria-describedby, atributo aria-invalid='true', validación de '@', foco al primer error y aria-live='polite' en el carrito.
+A quién ayuda: Personas daltónicas o ciegas que no perciben el cambio de color del borde y necesitan escuchar tanto los errores como el estado del carrito.
 
 -----------------------------------------------------------------------------------------------------
 ## 2. Retos extra (opcional)

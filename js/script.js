@@ -31,3 +31,8 @@ function enviar() {
 
   alert('Mensaje enviado');
 }
+if (valCorreo === "" || valCorreo.indexOf("@") === -1) {
+  correo.setAttribute("aria-invalid", "true");
+  errCorreo.textContent = "Error: introduce un correo válido con @.";
+  primerError = primerError || correo;
+}
