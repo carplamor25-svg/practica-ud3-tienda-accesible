@@ -31,7 +31,8 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 -----------------------------------------------------------------------------------------------------
 Mejora 1: 
 
-Fichero: index.html (etiquetas <html> y <title>) | Criterio WCAG: 3.1.1 Idioma de la página (A) y 2.4.2 Titulado de páginas (A)
+Fichero: index.html (etiquetas <html> y <title>) 
+Criterio WCAG: 3.1.1 Idioma de la página (A) y 2.4.2 Titulado de páginas (A)
 
 Declarar el idioma del documento y un título descriptivo, es decir revisando el codigo he podido encontrar que en ningun momento se declara el idioma del archivo : La etiqueta <html> no tenia el atributo lang='es' y el <title> mostraba el texto generico 'Document'.
 
@@ -44,6 +45,12 @@ A quién ayuda: Usuarios ciegos con lector de pantalla (NVDA/Orca) para que el s
 
 -----------------------------------------------------------------------------------------------------
 Mejora 2: 
+Fichero: index.html (etiqueta <meta name='viewport'>)
+Criterio WCAG: 1.4.4 Redimensionar texto (AA)
+Problema detectado: Los parámetros maximum-scale=1 y user-scalable=no no permitian ampliar la página mediante scroll o simplemente haciendo zoom con los dedos ni desde la propia interfaz de la página.
+Qué se ha cambiado: Se eliminaron maximum-scale=1 y user-scalable=no dejando content='width=device-width, initial-scale=1.0' para asi poder hacer zoom manualmente y mediante la interfaz de manera correcta y no desproporcionada.
+A quién ayuda: Personas con baja visión que necesitan hacer zoom en móviles o tabletas para leer textos y precios como a su vez poder apreciar toda la interfaz de un tamaño adecuado manualmente para todo el publico.
+
 
 -----------------------------------------------------------------------------------------------------
 
@@ -118,6 +125,7 @@ Mejora 15:
 | A    |              |               |         |
 | B    |              |               |         |
 
+
 ## 3. Auditoría automática (antes y después)
 
 Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
@@ -126,6 +134,8 @@ Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 - Resultado **después** de mis cambios:
 - Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
 Problema de colores demasiados claros y apenas lejibles junto con apartados que no funcionan correctamente. 
+
+
 
 ## 4. Pruebas manuales antes
 
@@ -143,6 +153,7 @@ Podemos observar que se traga todos los errores y envia el formulario aunque hay
 El lector pronuncia correctamente en español (lang="es"), anuncia las regiones semánticas (navegación, principal, pie), lee el enlace "Saltar al contenido principal", describe cada botella en lugar de leer el nombre de archivo, distingue cada enlace "Más información", reconoce todos los botones nativos, asocia cada celda de la tabla de envíos con su cabecera y lee las etiquetas y mensajes de error del formulario.
 
 ## 4.1 Pruebas manuales despues
+
 
 
 ## 5. Reflexión
