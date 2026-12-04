@@ -169,7 +169,12 @@ A quién ayuda: Usuarios de teclado y lectores de pantalla, que ahora pueden enf
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 14: 
+Mejora 14: Asociar etiquetas <label> visibles y tipos adecuados a los campos del formulario
+Ficheros: index.html y styles/estilos.css 
+Criterio WCAG: 1.3.1 (A) y 3.3.2 Etiquetas o instrucciones (A)
+Problema detectado: Los cuatro campos del formulario solo usaban placeholder (desaparece al escribir) y todos tenían type='text'.
+Qué se ha cambiado: Se añadieron etiquetas <label for='...'> visibles encima de cada campo, indicando los obligatorios y usando type='email' y type='tel'.
+A quién ayuda: Usuarios de lectores de pantalla, personas con dificultades cognitivas/memoria y usuarios móviles (teclado adaptado a email y teléfono).
 
 -----------------------------------------------------------------------------------------------------
 

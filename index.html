@@ -116,8 +116,12 @@
 
     <h4 class="seccion__titulo">Contacto</h4>
     <form class="formulario" action="#" method="post">
-      <input class="formulario__control" type="text" id="nombre" name="nombre" placeholder="Nombre">
-      <input class="formulario__control" type="text" id="correo" name="correo" placeholder="Correo electrónico">
+      <!-- <input class="formulario__control" type="text" id="nombre" name="nombre" placeholder="Nombre">
+      <input class="formulario__control" type="text" id="correo" name="correo" placeholder="Correo electrónico"> -->
+      <label class="formulario__etiqueta" for="nombre">Nombre (obligatorio)</label>
+      <input class="formulario__control" type="text" id="nombre" name="nombre" required aria-describedby="error-nombre">
+      <span class="formulario__error" id="error-nombre" aria-live="polite"></span>
+
       <input class="formulario__control" type="text" id="telefono" name="telefono" placeholder="Teléfono">
       <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje" placeholder="Mensaje"></textarea>
       <!-- <div class="boton boton--enviar" onclick="enviar()">Enviar mensaje</div> -->
