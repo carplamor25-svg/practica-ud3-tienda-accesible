@@ -55,7 +55,12 @@ A quién ayuda: Personas con baja visión que necesitan hacer zoom en móviles o
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 3: 
+Mejora 3:
+Fichero: index.html (logotipo y 3 imágenes de producto) 
+Criterio WCAG: 1.1.1 Contenido no textual (A) 
+Problema detectado: El logotipo tenía alt='logo.png' (nombre de archivo) y las tres imágenes de botellas no tenían atributo alt.
+Qué se ha cambiado: Se redactó alt='Olivar de la Sierra - Inicio' en el logo y descripciones claras de cada botella en los tres productos.
+A quién ayuda: Personas ciegas o con discapacidad visual grave que dependen de lectores de pantalla para conocer el contenido de cada imagen.
 
 -----------------------------------------------------------------------------------------------------
 
