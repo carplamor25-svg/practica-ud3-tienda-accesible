@@ -108,6 +108,11 @@ A quién ayuda: Usuarios de lectores de pantalla que consultan la lista global d
 
 -----------------------------------------------------------------------------------------------------
 Mejora 8: 
+Fichero: styles/estilos.css (línea 5)
+Criterio WCAG: 2.4.7 Foco visible (AA)
+Problema detectado: La regla *:focus { outline: none; } eliminaba por completo el borde de foco del navegador, permitiendo que no se pueda identificar donde esta el cursor de pantalla al tabular.
+Qué se ha cambiado: Se eliminó outline: none y se definió un contorno de alto contraste (3px solid #2B3318 con outline-offset: 3px) mediante :focus-visible para así si poder identificar el cursor de navegacion mediante el teclado de una manera efectiva y clara.
+A quién ayuda: Personas que navegan con teclado o tienen dificultades de atención/visión y necesitan saber qué elemento está seleccionado, junto la facilidad que ha aumentado de poder encontrar donde esta el usuario navegando.
 
 -----------------------------------------------------------------------------------------------------
 
