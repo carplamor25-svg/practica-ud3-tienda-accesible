@@ -29,7 +29,7 @@ Rellena una fila por cada mejora que apliques. En «Dónde» indica el fichero y
 | 14 |       |                 |                            |                                     |
 | 15 |       |                 |                            |                                     |
 -----------------------------------------------------------------------------------------------------
-Mejora 1: 
+Mejora 1: Declarar el idioma del documento y un título descriptivo
 
 Fichero: index.html (etiquetas <html> y <title>) 
 Criterio WCAG: 3.1.1 Idioma de la página (A) y 2.4.2 Titulado de páginas (A)
@@ -44,7 +44,7 @@ A quién ayuda: Usuarios ciegos con lector de pantalla (NVDA/Orca) para que el s
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 2: 
+Mejora 2: Permitir el zoom del usuario en la etiqueta viewport
 Fichero: index.html (etiqueta <meta name='viewport'>)
 Criterio WCAG: 1.4.4 Redimensionar texto (AA)
 Problema detectado: Los parámetros maximum-scale=1 y user-scalable=no no permitian ampliar la página mediante scroll o simplemente haciendo zoom con los dedos ni desde la propia interfaz de la página.
@@ -55,7 +55,7 @@ A quién ayuda: Personas con baja visión que necesitan hacer zoom en móviles o
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 3:
+Mejora 3: Textos alternativos adecuados en logotipo y fotografías de producto
 Fichero: index.html (logotipo y 3 imágenes de producto) 
 Criterio WCAG: 1.1.1 Contenido no textual (A) 
 Problema detectado: El logotipo tenía alt='logo.png' (nombre de archivo) y las tres imágenes de botellas no tenían atributo alt.
@@ -65,7 +65,7 @@ A quién ayuda: Personas ciegas o con discapacidad visual grave que dependen de 
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 4: 
+Mejora 4: Sustituir contenedores genéricos por regiones semánticas HTML5
 Fichero: index.html (estructura general)
 Criterio WCAG: 1.3.1 Información y relaciones (A)
 Problema detectado: Toda la web estaba construida con etiquetas <div> genéricas sin regiones semánticas ni anclas válidas en el menú.
@@ -75,7 +75,7 @@ A quién ayuda: Usuarios de tecnologías de apoyo que navegan saltando entre reg
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 5: 
+Mejora 5: Corregir la jerarquía de encabezados (<h1> → <h2> → <h3>)
 Fichero: index.html (títulos de cabecera, secciones y productos)
 Criterio WCAG: 1.3.1 (A) y 2.4.6 Encabezados y etiquetas (AA)
 Problema detectado: No existía <h1> (era un <div>), las secciones usaban <h4> saltándose niveles y los productos usaban <h2> dentro de <h4>.
@@ -85,7 +85,7 @@ A quién ayuda: Usuarios de lectores de pantalla que exploran la estructura de l
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 6: 
+Mejora 6: Añadir enlace «Saltar al contenido principal» (Skip Link)
 Ficheros: index.html y styles/estilos.css
 Criterio WCAG: 2.4.1 Evitar bloques (A)
 Problema detectado: No existía un mecanismo para omitir la cabecera y el menú de navegación al entrar con el teclado, por la tanto la tabulación y la navegación mediante teclado se cometia por saltos y imprudencias.
@@ -96,7 +96,7 @@ A quién ayuda: Usuarios que navegan exclusivamente con teclado o conmutadores, 
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 7: 
+Mejora 7: Hacer descriptivos los enlaces ambiguos («haz clic aquí» y «Más información»)
 Fichero: index.html (enlace de catálogo y 3 enlaces de producto)
 Criterio WCAG: 2.4.4 Propósito de los enlaces (A)
 Problema detectado: Había un enlace llamado 'haz clic aquí' y tres enlaces idénticos llamados 'Más información' imposibles de distinguir fuera de contexto, porque disponian del mismo identificador por lo tanto todos tenian el mismo destinatario produciendose un enfrentamiento entre ellos 
@@ -107,7 +107,7 @@ A quién ayuda: Usuarios de lectores de pantalla que consultan la lista global d
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 8: 
+Mejora 8: Restaurar un indicador de foco visible en todos los elementos interactivos
 Fichero: styles/estilos.css (línea 5)
 Criterio WCAG: 2.4.7 Foco visible (AA)
 Problema detectado: La regla *:focus { outline: none; } eliminaba por completo el borde de foco del navegador, permitiendo que no se pueda identificar donde esta el cursor de pantalla al tabular.
@@ -117,7 +117,7 @@ A quién ayuda: Personas que navegan con teclado o tienen dificultades de atenci
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 9: 
+Mejora 9: Corregir el contraste insuficiente de textos, enlaces, precios y botones
 Fichero: styles/estilos.css
 Criterio WCAG: 1.4.3 Contraste mínimo (AA >= 4.5:1)
 Problema detectado: El texto general (#999999), enlaces (#8FA33F), precios (#E0A43A), botones (#F0B84A con texto blanco) y pie (#888888) tenían colores identificativos inferiores a 3.2:1, haciendo que se vieran demasiado claros dificultando su lejibilidad, e impidiendo cumplir con la normativa de contraste de identificación de apartados.
@@ -127,7 +127,7 @@ A quién ayuda: Personas con baja visión, daltonismo, cataratas o usuarios que 
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 10: 
+Mejora 10: Diseño adaptable (Responsive) sin scroll horizontal hasta 320 px / 400 % de zoom
 Fichero: styles/estilos.css
 Criterio WCAG: 1.4.10 Reajuste / Reflow (AA)
 Problema detectado: Los anchos fijos (width: 1000px y 520px) generaban desplazamiento horizontal al ampliar al 200%/400% o en pantallas de 320 px que hacían que el contenido se saliera de sus celdas y por tanto de la pantalla del navegador, difucultando así su vizualización en formato aumentado.
@@ -138,7 +138,7 @@ A quién ayuda: Usuarios con baja visión que amplían la pantalla al 200 % o 40
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 11: 
+Mejora 11: Detener o respetar la preferencia de movimiento reducido en el banner animado
 Fichero: styles/estilos.css (clase .banner__texto)
 Criterio WCAG: 2.2.2 Pausar, detener, ocultar (A)
 Problema detectado: El texto del banner superior se desplazaba continuamente sin forma de detenerlo ni respetar la configuración de movimiento reducido.
@@ -149,7 +149,7 @@ A quién ayuda: Personas con trastornos vestibulares (mareos por movimiento), d�
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 12: 
+Mejora 12: Dotar a la tabla de envíos de título (<caption>), <thead>/<tbody> y cabeceras <th scope="col">
 Ficheros: index.html y styles/estilos.css 
 Criterio WCAG: 1.3.1 Información y relaciones (A)
 Problema detectado: La tabla de tarifas usaba únicamente celdas <td> (incluso en los encabezados) y carecía de título descriptivo <caption>.
@@ -159,7 +159,12 @@ A quién ayuda: Usuarios ciegos con lector de pantalla para que el software asoc
 -----------------------------------------------------------------------------------------------------
 
 -----------------------------------------------------------------------------------------------------
-Mejora 13: 
+Mejora 13: Convertir los botones falsos (<div onclick>) en elementos <button> nativos
+Ficheros: index.html y styles/estilos.css 
+Criterio WCAG: 2.1.1 Teclado (A) y 4.1.2 Nombre, función, valor (A)
+Problema detectado: Los tres botones 'Añadir al carrito' y el botón 'Enviar mensaje' eran etiquetas <div onclick>, inaccesibles desde el teclado, ya que al tabular salta los 3 sin pasar de 1 en 1.
+Qué se ha cambiado: Se reemplazaron por <button type='button' aria-label='Añadir [Producto] al carrito'> y <button type='submit'>, ajustando border: none en CSS, permitiendo interactuar ahora con ellos y su funcionamiento correctamente.
+A quién ayuda: Usuarios de teclado y lectores de pantalla, que ahora pueden enfocar los botones con Tab, activarlos con Enter/Espacio y oír su rol.
 
 -----------------------------------------------------------------------------------------------------
 
