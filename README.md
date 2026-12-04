@@ -118,6 +118,11 @@ A quién ayuda: Personas que navegan con teclado o tienen dificultades de atenci
 
 -----------------------------------------------------------------------------------------------------
 Mejora 9: 
+Fichero: styles/estilos.css
+Criterio WCAG: 1.4.3 Contraste mínimo (AA >= 4.5:1)
+Problema detectado: El texto general (#999999), enlaces (#8FA33F), precios (#E0A43A), botones (#F0B84A con texto blanco) y pie (#888888) tenían colores identificativos inferiores a 3.2:1, haciendo que se vieran demasiado claros dificultando su lejibilidad, e impidiendo cumplir con la normativa de contraste de identificación de apartados.
+Qué se ha cambiado: Se oscurecieron los tonos manteniendo la identidad oliva y dorado de la marca (#33382E, #4E5E18, #8A5800 y #4A4F45), logrando identificadores de colores superiores a 5.6:1.
+A quién ayuda: Personas con baja visión, daltonismo, cataratas o usuarios que leen la web bajo luz solar intensa, facilitando su lectura.
 
 -----------------------------------------------------------------------------------------------------
 

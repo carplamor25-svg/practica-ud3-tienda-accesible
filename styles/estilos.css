@@ -14,11 +14,28 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
   line-height: 20px;
-  color: #999999;
+  color: #33382E; 
   background: #ffffff;
 }
+/* body { 
+  color: #33382E; 
+} */
+a { 
+  color: #4E5E18; 
+}
+.producto__precio { 
+  color: #8A5800; 
+}
+.boton { 
+  background: #8A5800; 
+  color: #ffffff; 
+}
+.pie__texto, .pie__enlace { 
+  color: #4A4F45; 
+}
 
-a { color: #8FA33F; }
+
+/* a { color: #8FA33F; } */
 
 /* Cabecera y menú */
 .cabecera {
@@ -78,13 +95,13 @@ a { color: #8FA33F; }
 .producto__imagen { display: block; width: 100%; height: auto; border-radius: 6px; }
 .producto__nombre { font-size: 18px; color: #2B3318; margin: 12px 0 4px; }
 .producto__descripcion { margin: 0 0 8px; font-size: 13px; }
-.producto__precio { margin: 0 0 8px; font-size: 20px; font-weight: bold; color: #E0A43A; }
+.producto__precio { margin: 0 0 8px; font-size: 20px; font-weight: bold; color: #8A5800; }
 .producto__enlace { display: block; margin-bottom: 12px; font-size: 13px; }
 
 .boton {
   display: inline-block;
   padding: 10px 18px;
-  background: #F0B84A;
+  background: #8A5800;
   color: #ffffff;
   font-weight: bold;
   border-radius: 6px;
@@ -112,5 +129,5 @@ a { color: #8FA33F; }
 
 /* Pie */
 .pie { margin-top: 48px; padding: 24px 0; background: #f2f2f2; text-align: center; }
-.pie__texto { margin: 0 0 4px; font-size: 12px; color: #888888; }
-.pie__enlace { color: #888888; }
+.pie__texto { margin: 0 0 4px; font-size: 12px; color: #4A4F45; }
+.pie__enlace { color: #4A4F45; }
