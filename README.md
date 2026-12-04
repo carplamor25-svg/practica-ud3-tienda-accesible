@@ -139,6 +139,12 @@ A quién ayuda: Usuarios con baja visión que amplían la pantalla al 200 % o 40
 
 -----------------------------------------------------------------------------------------------------
 Mejora 11: 
+Fichero: styles/estilos.css (clase .banner__texto)
+Criterio WCAG: 2.2.2 Pausar, detener, ocultar (A)
+Problema detectado: El texto del banner superior se desplazaba continuamente sin forma de detenerlo ni respetar la configuración de movimiento reducido.
+Qué se ha cambiado: Se añadió pausa al pasar el ratón o enfocar (.banner:hover / :focus-within) y se desactivó la animación bajo @media (prefers-reduced-motion: reduce).
+A quién ayuda: Personas con trastornos vestibulares (mareos por movimiento), déficit de atención o velocidad de lectura reducida.
+
 
 -----------------------------------------------------------------------------------------------------
 

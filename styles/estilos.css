@@ -67,8 +67,15 @@ a {
   font-size: 13px;
   color: #ffffff;
   padding-left: 100%;
-  animation: desplazar 18s linear infinite;
+  /* animation: desplazar 18s linear infinite; */
+  
 }
+.banner:hover .banner__texto, .banner:focus-within .banner__texto { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .banner__texto { animation: none; padding-left: 16px; white-space: normal; text-align: center; 
+  display: block; }
+}
+
 @keyframes desplazar {
   from { transform: translateX(0); }
   to   { transform: translateX(-100%); }
