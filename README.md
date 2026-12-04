@@ -225,7 +225,7 @@ e impidiendo que funcionaran correctamente.
 Herramienta utilizada (axe DevTools, WAVE o Lighthouse):
 
 - Resultado **antes** de mis cambios (nº de errores o puntuación): la puntuacion obetenia con Lighthouse ha sido de: un 58% de accesibilidad, un 100% de rendimiento y por último tiene una puntuación de 12 sobre 100 de puntos de recursos y funcionamiento. Con algunos erroes de consola y evio de datos.
-- Resultado **después** de mis cambios:
+- Resultado **después** de mis cambios: Lighthouse obtuvo **100/100 en accesibilidad**, **78/100 en rendimiento** y **96/100 en prácticas recomendadas**; además, indica 10 comprobaciones manuales adicionales. WAVE muestra **0 errores**, **0 errores de contraste** y **3 alertas** que requieren revisión manual (10 características, 19 elementos de estructura y 19 atributos ARIA). El validador Nu HTML muestra **2 advertencias** por guiones dobles dentro de comentarios HTML.
 - Problemas que la herramienta **no** detectó y que encontraste tú (indica cuáles y cómo los encontraste):
 Problema de colores demasiados claros y apenas lejibles junto con apartados que no funcionan correctamente.
 
@@ -245,6 +245,24 @@ Podemos observar que se traga todos los errores y envia el formulario aunque hay
 El lector pronuncia correctamente en español (lang="es"), anuncia las regiones semánticas (navegación, principal, pie), lee el enlace "Saltar al contenido principal", describe cada botella en lugar de leer el nombre de archivo, distingue cada enlace "Más información", reconoce todos los botones nativos, asocia cada celda de la tabla de envíos con su cabecera y lee las etiquetas y mensajes de error del formulario.
 
 ## 4.1 Pruebas manuales despues
+
+- [x] Recorrer la página solo con el teclado (Tab, Mayús+Tab, Enter y Espacio):
+  El enlace «Saltar al contenido principal» recibe el primer foco y los elementos interactivos muestran un contorno visible. El orden permite pasar por el logotipo, el menú, el control del banner, los enlaces y los botones de los productos y el formulario. Enter activa los enlaces y botones; Espacio activa los botones. Al añadir un producto, el carrito actualiza su mensaje de estado.
+
+- [x] Comprobar el reajuste en una pantalla móvil estrecha:
+  La captura móvil muestra la página a 332 × 576 px. En la prueba del navegador, el contenido también se adaptó a un viewport efectivo de 254 px sin desbordamiento horizontal; las tarjetas se apilan y la tabla se ajusta.
+
+- [ ] Ampliar la página al 200 % y al 400 % (ancho equivalente de 320 px):
+  Las capturas acreditan la vista móvil estrecha, pero no registran el zoom del navegador al 200 % y al 400 % por separado. Falta realizar y documentar esa comprobación específica.
+
+- [x] Probar el formulario con errores (vacío y con un correo sin @):
+  Al enviar el formulario vacío aparecen mensajes junto a Nombre y Correo electrónico, ambos campos quedan marcados como inválidos y el foco vuelve al primero. Un correo sin formato válido también muestra un error. Con datos válidos se informa de que el formulario está validado; el sitio todavía no tiene configurado el envío real de mensajes.
+
+- [ ] Escuchar la página con un lector de pantalla (NVDA o Narrador en Windows, u Orca en Linux) durante al menos un minuto:
+  El HTML incluye encabezados jerárquicos, regiones semánticas, textos alternativos, cabeceras de tabla y etiquetas de formulario. Aun así, las capturas no demuestran una prueba auditiva con lector de pantalla; queda pendiente activarlo y comprobar la lectura de encabezados, tabla y formulario.
+
+- [x] Comprobar el control del banner y la preferencia de movimiento reducido:
+  El botón «Pausar aviso» alterna entre pausar y reanudar el movimiento y actualiza `aria-pressed`. Con la preferencia de movimiento reducido activada, la animación se desactiva.
 
 ## 5. Reflexión
 
