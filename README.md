@@ -215,10 +215,10 @@ e impidiendo que funcionaran correctamente.
 
 ## 2. Retos extra (opcional)
 
-| Reto | Qué he hecho | Criterio WCAG | Por qué |
-|------|--------------|---------------|---------|
-| A    |              |               |         |
-| B    |              |               |         |
+| Reto | Qué implementar | Código / Cómo hacerlo | Criterio WCAG |
+|------|-----------------|-----------------------|---------------|
+| **Reto A: Botón de pausa manual en el banner** | Añadir un botón pequeño «Pausar aviso» dentro de `.banner` que alterne `animation-play-state: paused/running` y cambie su atributo `aria-pressed`. | Añadir `<button type="button" id="btn-banner" aria-pressed="false">Pausar aviso</button>` dentro de `.banner`. | 2.2.2 Pausar, detener, ocultar (Nivel A) |
+| **Reto B: Preferencia de alto contraste o tamaño de fuente** | Añadir soporte CSS para `@media (prefers-contrast: more)` aumentando el grosor de los bordes de tarjetas, tabla e inputs a `2px solid #000000`. | Añadir el bloque `@media (prefers-contrast: more) { … }` al final de `styles/estilos.css`. | 1.4.6 Contraste mejorado (Nivel AAA) |
 
 ## 3. Auditoría automática (antes y después)
 
