@@ -66,6 +66,11 @@ A quién ayuda: Personas ciegas o con discapacidad visual grave que dependen de 
 
 -----------------------------------------------------------------------------------------------------
 Mejora 4: 
+Fichero: index.html (estructura general)
+Criterio WCAG: 1.3.1 Información y relaciones (A)
+Problema detectado: Toda la web estaba construida con etiquetas <div> genéricas sin regiones semánticas ni anclas válidas en el menú.
+Qué se ha cambiado: Se sustituyeron por <header>, <nav aria-label='Navegación principal'>, <main id='contenido-principal'>, <section>, <article> y <footer>, enlazando el menú a sus secciones.
+A quién ayuda: Usuarios de tecnologías de apoyo que navegan saltando entre regiones principales (landmarks) mediante atajos de teclado como la tabulación.
 
 -----------------------------------------------------------------------------------------------------
 
