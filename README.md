@@ -150,6 +150,11 @@ A quién ayuda: Personas con trastornos vestibulares (mareos por movimiento), d�
 
 -----------------------------------------------------------------------------------------------------
 Mejora 12: 
+Ficheros: index.html y styles/estilos.css 
+Criterio WCAG: 1.3.1 Información y relaciones (A)
+Problema detectado: La tabla de tarifas usaba únicamente celdas <td> (incluso en los encabezados) y carecía de título descriptivo <caption>.
+Qué se ha cambiado: Se añadió <caption>Tarifas y plazos de envío por zona geográfica</caption>, <thead>, <tbody> y celdas <th scope='col'> y <th scope='row'>.
+A quién ayuda: Usuarios ciegos con lector de pantalla para que el software asocie automáticamente cada precio y plazo con su zona geográfica, indicando a su vez donde se encuentra y con que estamos relacionandonos en el navegador.
 
 -----------------------------------------------------------------------------------------------------
 
