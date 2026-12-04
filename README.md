@@ -97,6 +97,12 @@ A quién ayuda: Usuarios que navegan exclusivamente con teclado o conmutadores, 
 
 -----------------------------------------------------------------------------------------------------
 Mejora 7: 
+Fichero: index.html (enlace de catálogo y 3 enlaces de producto)
+Criterio WCAG: 2.4.4 Propósito de los enlaces (A)
+Problema detectado: Había un enlace llamado 'haz clic aquí' y tres enlaces idénticos llamados 'Más información' imposibles de distinguir fuera de contexto, porque disponian del mismo identificador por lo tanto todos tenian el mismo destinatario produciendose un enfrentamiento entre ellos 
+e impidiendo que funcionaran correctamente.
+Qué se ha cambiado: Se cambió 'haz clic aquí' por 'descarga nuestro catálogo completo de aceites (PDF)' y se añadió aria-label específico a cada enlace de producto, para asi poder distinguirlos y evitar el enfrentamiento de ambos enlaces.
+A quién ayuda: Usuarios de lectores de pantalla que consultan la lista global de enlaces de la página para navegar directamente, evitando el problema que había y permitiendo el funcionamiento de todos.
 
 -----------------------------------------------------------------------------------------------------
 
