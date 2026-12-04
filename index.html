@@ -10,23 +10,21 @@
   <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido principal</a>
   <header class="cabecera" id="inicio">
     <!-- <a href="#"><img class="cabecera__logo" src="img/logo.png" alt="logo.png"></a> -->
-    <a href="#">
+    <a href="#inicio">
       <img class="cabecera__logo" src="img/logo.png" alt="Olivar de la Sierra - Inicio">
-      <img class="producto__imagen" src="img/aceite-virgen.jpg" alt="Botella de aceite Virgen Extra Sierra">
-      <img class="producto__imagen" src="img/aceite-picual.jpg" alt="Botella de aceite Picual Cosecha Temprana">
-      <img class="producto__imagen" src="img/aceite-ecologico.jpg" alt="Botella de aceite Ecológico Hojiblanca">
     </a>
     <nav class="menu" aria-label="Navegación principal">
-      <a class="menu__enlace" href="#">Inicio</a>
-      <a class="menu__enlace" href="#">Aceites</a>
-      <a class="menu__enlace" href="#">Envíos</a>
-      <a class="menu__enlace" href="#">Contacto</a>
+      <a class="menu__enlace" href="#inicio">Inicio</a>
+      <a class="menu__enlace" href="#aceites">Aceites</a>
+      <a class="menu__enlace" href="#envios">Envíos</a>
+      <a class="menu__enlace" href="#contacto">Contacto</a>
     </nav>
     <!-- </div> -->
   </header>
 
   <div class="banner">
     <span class="banner__texto">Envío gratis en pedidos superiores a 40 € · Cosecha temprana disponible · Recogida en la almazara</span>
+    <button class="banner__pausa" type="button" aria-pressed="false">Pausar aviso</button>
   </div>
 
   <!-- <div class="principal"> -->
@@ -37,50 +35,53 @@
         <!-- <div class="titulo-principal">Aceite de oliva virgen extra de Córdoba</div> -->
         <h1 class="titulo-principal">Aceite de oliva virgen extra de Córdoba</h1>
         <p class="hero__descripcion">Elaborado en una almazara familiar de la Sierra Morena cordobesa. Cosechamos a mano y molemos en frío el mismo día.</p>
-        <p class="hero__descripcion">Descarga nuestro catálogo completo: <a href="#">haz clic aquí</a>.</p>
+        <p class="hero__descripcion">Consulta nuestro catálogo de aceites: <a href="#aceites">ver todos los aceites</a>.</p>
       </div>
     </div>
 
     <!-- <h4 class="seccion__titulo">Nuestros aceites</h4> -->
-    <h2 id="aceites" class="seccion__titulo">Nuestros aceites</h2>
+    <section id="aceites" aria-labelledby="titulo-aceites">
+    <h2 id="titulo-aceites" class="seccion__titulo">Nuestros aceites</h2>
     <div class="productos">
 
-      <div class="producto">
-        <img class="producto__imagen" src="img/aceite-virgen.jpg">
+      <article class="producto" id="producto-virgen">
+        <img class="producto__imagen" src="img/aceite-virgen.jpg" alt="Botella de aceite Virgen Extra Sierra">
         <!-- <h2 class="producto__nombre">Virgen Extra Sierra</h2> -->
         <h3 class="producto__nombre">Virgen Extra Sierra</h3>
         <p class="producto__descripcion">Equilibrado, con notas de hierba recién cortada y almendra verde.</p>
         <p class="producto__precio">8,90 €</p>
-        <a class="producto__enlace" href="#">Más información</a>
-        <!-- <div class="boton" onclick="anadir('Virgen Extra Sierra')">Añadir al carrito</div> -->
-        <button type="button" class="boton" onclick="anadir('Virgen Extra Sierra')" aria-label="Añadir Virgen Extra Sierra al carrito">Añadir al carrito</button>      
-      </div>
-
-      <div class="producto">
-        <img class="producto__imagen" src="img/aceite-picual.jpg">
-        <h2 class="producto__nombre">Picual Cosecha Temprana</h2>
-        <p class="producto__descripcion">Intenso y afrutado, con un amargor y picor muy marcados.</p>
-        <p class="producto__precio">11,50 €</p>
-        <a class="producto__enlace" href="#">Más información</a>
-        <!-- <div class="boton" onclick="anadir('Picual Cosecha Temprana')">Añadir al carrito</div> -->
-        <button type="button" class="boton" onclick="anadir('Virgen Extra Sierra')" aria-label="Añadir Virgen Extra Sierra al carrito">Añadir al carrito</button>      
-      </div>
-
-      <div class="producto">
-        <img class="producto__imagen" src="img/aceite-ecologico.jpg">
-        <h2 class="producto__nombre">Ecológico Hojiblanca</h2>
-        <p class="producto__descripcion">Suave y dulce, ideal para ensaladas, pescados y repostería.</p>
-        <p class="producto__precio">9,80 €</p>
-        <a class="producto__enlace" href="#">Más información</a>
+        <a class="producto__enlace" href="#contacto" aria-label="Más información sobre el aceite Virgen Extra Sierra; ir al formulario de contacto">Más información</a>
         <!-- <div class="boton" onclick="anadir('Virgen Extra Sierra')">Añadir al carrito</div> -->
         <button type="button" class="boton" onclick="anadir('Virgen Extra Sierra')" aria-label="Añadir Virgen Extra Sierra al carrito">Añadir al carrito</button>
-      </div>
+      </article>
+
+      <article class="producto" id="producto-picual">
+        <img class="producto__imagen" src="img/aceite-picual.jpg" alt="Botella de aceite Picual Cosecha Temprana">
+        <h3 class="producto__nombre">Picual Cosecha Temprana</h3>
+        <p class="producto__descripcion">Intenso y afrutado, con un amargor y picor muy marcados.</p>
+        <p class="producto__precio">11,50 €</p>
+        <a class="producto__enlace" href="#contacto" aria-label="Más información sobre el aceite Picual Cosecha Temprana; ir al formulario de contacto">Más información</a>
+        <!-- <div class="boton" onclick="anadir('Picual Cosecha Temprana')">Añadir al carrito</div> -->
+        <button type="button" class="boton" onclick="anadir('Picual Cosecha Temprana')" aria-label="Añadir Picual Cosecha Temprana al carrito">Añadir al carrito</button>
+      </article>
+
+      <article class="producto" id="producto-ecologico">
+        <img class="producto__imagen" src="img/aceite-ecologico.jpg" alt="Botella de aceite Ecológico Hojiblanca">
+        <h3 class="producto__nombre">Ecológico Hojiblanca</h3>
+        <p class="producto__descripcion">Suave y dulce, ideal para ensaladas, pescados y repostería.</p>
+        <p class="producto__precio">9,80 €</p>
+        <a class="producto__enlace" href="#contacto" aria-label="Más información sobre el aceite Ecológico Hojiblanca; ir al formulario de contacto">Más información</a>
+        <!-- <div class="boton" onclick="anadir('Virgen Extra Sierra')">Añadir al carrito</div> -->
+        <button type="button" class="boton" onclick="anadir('Ecológico Hojiblanca')" aria-label="Añadir Ecológico Hojiblanca al carrito">Añadir al carrito</button>
+      </article>
 
     </div>
+    </section>
 
-    <p class="carrito">Carrito: <span id="carrito">0</span> productos</p>
+    <p class="carrito" id="carrito" role="status" aria-live="polite" aria-atomic="true">Carrito: 0 productos</p>
 
-    <h4 class="seccion__titulo">Gastos de envío</h4>
+    <section id="envios" aria-labelledby="titulo-envios">
+    <h2 id="titulo-envios" class="seccion__titulo">Gastos de envío</h2>
     <table class="tabla">
       <caption>Tarifas y plazos de envío por zona geográfica</caption>
       <!-- <tr class="tabla__fila tabla__fila--cabecera">
@@ -97,36 +98,48 @@
       </thead>
       <tbody>
         <tr class="tabla__fila">
-          <th>Península</th>
+          <th scope="row">Península</th>
           <td>24-48 horas</td>
           <td>4,90 €</td>
         </tr>
         <tr class="tabla__fila">
-          <th>Baleares</th>
+          <th scope="row">Baleares</th>
           <td>48-72 horas</td>
           <td>7,90 €</td>
         </tr>
         <tr class="tabla__fila">
-          <th>Canarias</th>
+          <th scope="row">Canarias</th>
           <td>5-7 días</td>
           <td>12,90 €</td>
         </tr>
       </tbody>
     </table>
 
-    <h4 class="seccion__titulo">Contacto</h4>
-    <form class="formulario" action="#" method="post">
+    </section>
+
+    <section id="contacto" aria-labelledby="titulo-contacto">
+    <h2 id="titulo-contacto" class="seccion__titulo">Contacto</h2>
+    <form class="formulario" action="#" method="post" novalidate>
       <!-- <input class="formulario__control" type="text" id="nombre" name="nombre" placeholder="Nombre">
       <input class="formulario__control" type="text" id="correo" name="correo" placeholder="Correo electrónico"> -->
       <label class="formulario__etiqueta" for="nombre">Nombre (obligatorio)</label>
       <input class="formulario__control" type="text" id="nombre" name="nombre" required aria-describedby="error-nombre">
       <span class="formulario__error" id="error-nombre" aria-live="polite"></span>
 
-      <input class="formulario__control" type="text" id="telefono" name="telefono" placeholder="Teléfono">
-      <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje" placeholder="Mensaje"></textarea>
+      <label class="formulario__etiqueta" for="correo">Correo electrónico (obligatorio)</label>
+      <input class="formulario__control" type="email" id="correo" name="correo" required aria-describedby="error-correo">
+      <span class="formulario__error" id="error-correo" aria-live="polite"></span>
+
+      <label class="formulario__etiqueta" for="telefono">Teléfono (opcional)</label>
+      <input class="formulario__control" type="tel" id="telefono" name="telefono" autocomplete="tel">
+
+      <label class="formulario__etiqueta" for="mensaje">Mensaje (opcional)</label>
+      <textarea class="formulario__control formulario__control--mensaje" id="mensaje" name="mensaje"></textarea>
+      <p class="formulario__estado" id="estado-formulario" role="status" aria-live="polite"></p>
       <!-- <div class="boton boton--enviar" onclick="enviar()">Enviar mensaje</div> -->
        <button type="submit" class="boton boton--enviar">Enviar mensaje</button>
     </form>
+    </section>
   </main>
   <!-- </div> -->
 
