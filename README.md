@@ -86,6 +86,12 @@ A quién ayuda: Usuarios de lectores de pantalla que exploran la estructura de l
 
 -----------------------------------------------------------------------------------------------------
 Mejora 6: 
+Ficheros: index.html y styles/estilos.css
+Criterio WCAG: 2.4.1 Evitar bloques (A)
+Problema detectado: No existía un mecanismo para omitir la cabecera y el menú de navegación al entrar con el teclado, por la tanto la tabulación y la navegación mediante teclado se cometia por saltos y imprudencias.
+Qué se ha cambiado: Se añadió <a class='saltar-contenido' href='#contenido-principal'> al inicio de <body> y estilos CSS para mostrarlo al recibir foco y poder navegar con el teclado.
+A quién ayuda: Usuarios que navegan exclusivamente con teclado o conmutadores, ahorrándoles pulsaciones repetitivas de Tab y el uso del raton.
+
 
 -----------------------------------------------------------------------------------------------------
 
