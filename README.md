@@ -128,6 +128,12 @@ A quién ayuda: Personas con baja visión, daltonismo, cataratas o usuarios que 
 
 -----------------------------------------------------------------------------------------------------
 Mejora 10: 
+Fichero: styles/estilos.css
+Criterio WCAG: 1.4.10 Reajuste / Reflow (AA)
+Problema detectado: Los anchos fijos (width: 1000px y 520px) generaban desplazamiento horizontal al ampliar al 200%/400% o en pantallas de 320 px que hacían que el contenido se saliera de sus celdas y por tanto de la pantalla del navegador, difucultando así su vizualización en formato aumentado.
+Qué se ha cambiado: Se cambiaron los anchos fijos por max-width y width: 100%, flex-wrap en cabecera y tarjetas, y una media query para apilar el texto del hero en pantallas pequeñas.
+A quién ayuda: Usuarios con baja visión que amplían la pantalla al 200 % o 400 % y usuarios de teléfonos móviles estrechos.
+
 
 -----------------------------------------------------------------------------------------------------
 

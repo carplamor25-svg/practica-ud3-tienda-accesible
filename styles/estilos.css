@@ -42,9 +42,13 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 1000px;
+  /* width: 1000px; */
   margin: 0 auto;
-  padding: 12px 0;
+  /* padding: 12px 0; */
+  max-width: 1000px; 
+  width: 100%; 
+  padding: 12px 16px; 
+  flex-wrap: wrap; 
 }
 .cabecera__logo { display: block; width: 160px; height: auto; }
 .menu__enlace {
@@ -71,7 +75,8 @@ a {
 }
 
 /* Contenido */
-.principal { width: 1000px; margin: 0 auto; }
+/* .principal { width: 1000px; margin: 0 auto; } */
+.principal { max-width: 1000px; width: 100%; padding: 0 16px; }
 
 .hero { position: relative; margin-top: 20px; }
 .hero__imagen { display: block; width: 100%; height: 300px; object-fit: cover; border-radius: 8px; }
@@ -90,8 +95,8 @@ a {
 .seccion__titulo { font-size: 22px; color: #2B3318; margin: 36px 0 14px; }
 
 /* Productos */
-.productos { display: flex; gap: 20px; }
-.producto { width: 320px; border: 1px solid #dddddd; border-radius: 8px; padding: 16px; }
+.productos { display: flex; gap: 20px; flex-wrap: wrap;  }
+.producto {display:flex; width: 320px; border: 1px solid #dddddd; border-radius: 8px; padding: 16px; flex: 1 1 280px; max-width: 100%;  }
 .producto__imagen { display: block; width: 100%; height: auto; border-radius: 6px; }
 .producto__nombre { font-size: 18px; color: #2B3318; margin: 12px 0 4px; }
 .producto__descripcion { margin: 0 0 8px; font-size: 13px; }
@@ -115,7 +120,7 @@ a {
 .tabla__fila--cabecera td { background: #2B3318; color: #ffffff; font-weight: bold; }
 
 /* Formulario */
-.formulario { display: flex; flex-direction: column; gap: 12px; width: 520px; }
+.formulario { display: flex; flex-direction: column; gap: 12px; max-width: 520px; width: 100%;  }
 .formulario__control {
   width: 100%;
   padding: 10px 12px;
